@@ -2,11 +2,13 @@
   <div class="container py-5">
     <div class="row justify-content-center">
       <div class="col-12 col-md-8 col-lg-6">
+        <!-- Cabeçalho -->
         <div class="text-center mb-4">
           <h1 class="text-white display-4 fw-bold mb-3">Calculadora</h1>
           <p class="text-white-50 lead">Calculadora aritmética</p>
         </div>
 
+        <!-- Card da Calculadora -->
         <div class="card shadow-lg border-0">
           <div class="card-body p-4">
             <NumberInput 
@@ -38,6 +40,7 @@
           </div>
         </div>
 
+        <!-- Rodapé -->
         <div class="text-center mt-4">
           <small class="text-white-50">Altere os valores para ver o cálculo em tempo real</small>
         </div>
